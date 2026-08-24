@@ -1,0 +1,7 @@
+# 统一 LF 换行，避免 Windows 检出时 CRLF 混入
+* text=auto eol=lf
+*.md text eol=lf
+*.js text eol=lf
+*.json text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf

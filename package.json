@@ -1,0 +1,25 @@
+{
+  "name": "devstorymatrix",
+  "version": "0.1.0",
+  "description": "四端开发者内容工厂：一份 story.md 生成 X 线程 / 掘金长文 / B 站口播 / 小红书九宫格",
+  "type": "module",
+  "bin": {
+    "devstory": "src/cli.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test tests/",
+    "start": "node src/cli.js"
+  },
+  "keywords": [
+    "content-factory",
+    "developer-story",
+    "x-thread",
+    "juejin",
+    "bilibili",
+    "xiaohongshu"
+  ],
+  "license": "MIT"
+}
