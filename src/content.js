@@ -196,7 +196,7 @@ export function buildJuejin(story, style) {
 
   const summary =
     style === '干货'
-      ? `${firstSentence(happened)} ${firstSentence(stuck)} 经过一步步排查，最终问题得到解决：${firstSentence(solved)}。${f.summary}`
+      ? `${firstSentence(happened)} ${stripTerminal(firstSentence(stuck))}。经过一步步排查，最终问题得到解决：${stripTerminal(firstSentence(solved))}。全文记录现象、卡点与解法顺序，重点在「先定位、再动手」。`
       : `${firstSentence(happened)} 后来我在这上面卡了很久：${stripTerminal(firstSentence(stuck))}。${f.summary}`;
 
   const body = [

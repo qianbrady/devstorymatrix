@@ -12,7 +12,8 @@ export const REQUIRED_SECTIONS = ['发生了什么', '卡在哪里', '怎么解�
  * @returns {Record<string, string>} 键为小节名/标题，值为去首尾空白、压缩连续空行的正文
  */
 export function parseStory(text) {
-  const lines = String(text ?? '').split(/\r?\n/);
+  // 兼容 Windows 常见带 BOM 的 UTF-8 文件：剥离首字符 BOM
+  const lines = String(text ?? '').replace(/^\uFEFF/, '').split(/\r?\n/);
   const sections = new Map();
   let title = null;
   let current = null;

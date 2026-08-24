@@ -54,3 +54,9 @@ test('正常路径：缺少特定小节但在正文中出现的文字不算小�
   const onlyH1 = `# 怎么解决\n\n## 发生了什么\n发生了。\n\n## 卡在哪里\n卡住了。\n\n## 一个真实细节\n细节。\n`;
   assert.deepEqual(missingSections(parseStory(onlyH1)), ['怎么解决']);
 });
+
+test('边界：带 UTF-8 BOM 的文件也能正常解析（Windows 记事本产物）', () => {
+  const withBom = `\uFEFF${FULL_STORY}`;
+  assert.equal(missingSections(parseStory(withBom)).length, 0);
+  assert.equal(parseStory(withBom).title, '标题：一次内存泄漏排查');
+});

@@ -123,10 +123,12 @@ node src/cli.js [story.md] [选项]
 node --test tests/
 ```
 
-**受限 shell 提示**：若你的环境禁止子进程管道（如某些容器沙箱），可用单进程等价入口（覆盖同一批测试文件与断言）：
+**受限 shell 提示**：若你的环境禁止子进程管道（如某些容器沙箱），有两种等价入口（覆盖同一批测试文件与断言）：
 
 ```bash
 node tests/run.js
+# 或标准命令的单进程隔离变体：
+node --test --test-isolation=none "tests/*.test.js"
 ```
 
 ## Roadmap
