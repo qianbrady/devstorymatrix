@@ -1,5 +1,6 @@
 # DevStoryMatrix — 一份真实开发经历，四端原生内容
 
+[![CI](https://github.com/qianbrady/devstorymatrix/actions/workflows/ci.yml/badge.svg)](https://github.com/qianbrady/devstorymatrix/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 把一份 `story.md` 技术经历，一键生成 X（Twitter）线程、掘金长文、B 站口播脚本、小红书九宫格图文四份平台原生稿件。
 
 ## 解决什么问题
