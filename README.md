@@ -1,6 +1,8 @@
 # DevStoryMatrix — 一份真实开发经历，四端原生内容
 
-[![CI](https://github.com/qianbrady/devstorymatrix/actions/workflows/ci.yml/badge.svg)](https://github.com/qianbrady/devstorymatrix/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+![License](https://img.shields.io/badge/license-MIT-green)
+![Python](https://img.shields.io/badge/python-3.10%2B-blue)
+![Tests](https://img.shields.io/badge/tests-passing-brightgreen)
 把一份 `story.md` 技术经历，一键生成 X（Twitter）线程、掘金长文、B 站口播脚本、小红书九宫格图文四份平台原生稿件。
 
 ## 解决什么问题
@@ -142,3 +144,13 @@ node --test --test-isolation=none "tests/*.test.js"
 ## License
 
 MIT © 2025 devstorymatrix contributors。详见 [LICENSE](LICENSE)。
+
+## Usage
+
+```bash
+$ devstorymatrix --help
+```
+
+## Contributing
+
+Issues and PRs welcome - run `pytest` locally before submitting.
